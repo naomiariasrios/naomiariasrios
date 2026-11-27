@@ -1,16 +1,32 @@
-## Hi there 👋
+<h2 align=center>⟡ naomi arias rios ⟡</h2>
 
-<!--
-**naomiariasrios/naomiariasrios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align=center>
 
-Here are some ideas to get you started:
+![Status](https://img.shields.io/badge/Status-Breaking_things_(legally)-black?style=flat-square&labelColor=ff1493) ![Focus](https://img.shields.io/badge/Focus-RE_%26_Embedded_Security-ff1493?style=flat-square&labelColor=black) ![Major](https://img.shields.io/badge/Major-Cybersecurity_%2B_PoliSci_@_RIT-black?style=flat-square&labelColor=ff1493)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
+
+```text
+naomi@rit:~$ whoami
+> cybersecurity + political science @ RIT ('28)
+
+naomi@rit:~$ cat focus.txt
+> reverse engineering · embedded/firmware security
+> pentesting · technical writing
+
+naomi@rit:~$ ls ./now
+> microcorruption/  picoctf/  security+  aws-cloud-practitioner
+```
+
+### ⟡ Writeups
+| Project | What it shows | Status |
+|---|---|---|
+| Microcorruption (MSP430) | Embedded assembly, debugging, memory corruption | In progress |
+| picoCTF GDB series | x86-64 dynamic analysis with GDB | Up next |
+
+All writeups live in [reverse-engineering-writeups](https://github.com/naomiariasrios/reverse-engineering-writeups).
+
+### ⟡ Experience
+- **CPTC (Collegiate Penetration Testing Competition)**: Security Researcher & Writing Lead, Regionals 2026
+- **Certifications:** Security+ (in progress) · AWS Cloud Practitioner (in progress)
+- **Tools:** Python · PowerShell · Bash · Nmap · Wireshark · Nessus · GDB
