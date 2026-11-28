@@ -2,19 +2,19 @@
 
 <p align=center>
 
-![Status](https://img.shields.io/badge/Status-Breaking_things_(legally)-black?style=flat-square&labelColor=ff1493) ![Focus](https://img.shields.io/badge/Focus-Pentesting_%C2%B7_RE_%C2%B7_Embedded-ff1493?style=flat-square&labelColor=black) ![Major](https://img.shields.io/badge/Major-Cybersecurity_%2B_PoliSci_@_RIT-black?style=flat-square&labelColor=ff1493)
+![Status](https://img.shields.io/badge/Status-Breaking_things_(legally)-black?style=flat-square&labelColor=ff1493) ![Focus](https://img.shields.io/badge/Focus-Pentesting_%C2%B7_RE_%C2%B7_Embedded-ff1493?style=flat-square&labelColor=black) ![Major](https://img.shields.io/badge/Major-Cybersecurity_%2B_PoliSci-black?style=flat-square&labelColor=ff1493)
 
 </p>
 
 ```text
-naomi@rit:~$ whoami
-> cybersecurity + political science @ RIT ('28)
+naomi@lab:~$ whoami
+> cybersecurity + political science student
 
-naomi@rit:~$ cat focus.txt
+naomi@lab:~$ cat focus.txt
 > penetration testing · reverse engineering
 > embedded/firmware security · technical writing
 
-naomi@rit:~$ ls ./now
+naomi@lab:~$ ls ./now
 > microcorruption/  picoctf/  security+  aws-cloud-practitioner
 ```
 
